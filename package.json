@@ -1,0 +1,21 @@
+{
+  "name": "project_mangment",
+  "version": "1.0.0",
+  "description": "a project mangment system ",
+  "keywords": [
+    "first",
+    "backend",
+    "project",
+    "freelancing"
+  ],
+  "license": "ISC",
+  "author": "zaid",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "devDependencies": {
+    "prettier": "3.9.9"
+  }
+}
